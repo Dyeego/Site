@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Casa dos Smartphones</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport"
+          content="width=device-width"/>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/produto.css">
+    <link rel="stylesheet" href="css/mobile.css" media="(max-width: 939px)">
+  </head>
+  <body>
+  <?php include("cabecalho.php"); ?>
+  <?php include("rodape.php"); ?>
+  
+    <?php include("header.php"); ?>
+
+
+
+    <div class="produto-back">
+            <div class="container">
+                <div class="produto">
+                <h1>HAWUEI P50</h1>
+                <p>por apenas R$ 9.299,00</p>
+
+                <form action="checkout.php" method="post">
+                    <fieldset class="cores">
+                        <legend>Escolha a cor:</legend>
+
+                        <input type="radio" name="cor" value="branco" id="branco">
+                        <label for="branco">
+                            <img src="C:\Users\dyego\Downloads\p50branco.png" alt="branco">
+                        </label>
+
+
+
+                        <input type="radio" name="cor" value="azul" id="azul">
+                        <label for="azul">
+                            <img src="C:\Users\dyego\OneDrive\Área de Trabalho\Site\img\p50azul.jpg" alt="azul">
+                        </label>
+                    </fieldset>
+
+                    
+
+                    <input type="submit" class="comprar" value="Comprar">
+
+                    <input type="hidden" name="nome" value="HAWUEI P50">
+                    <input type="hidden" name="preco" value="9.299,00">
+                </form>
+                </div>
+                <div class="detalhes">
+                    <h2>Detalhes do produto</h2>
+
+                    <p>O Huawei P50 é um celular Touchscreen de bom nível, ótimo para fotos, que pode satisfazer até o mais exigente dos usuários. Tem uma enorme tela Touchscreen de 6.5 polegadas com uma resolução de 2700x1224 pixel</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Caracteristicas</th>
+                                <th>Detalhe</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Traseira</td>
+                                <td>50MP + 12MP + 13MP</td>
+                            </tr>
+                            <tr>
+                                <td>Tamanho</td>
+                                <td>6.5 Polegadas</td>
+                            </tr>
+                            <tr>
+                                <td>Processador</td>
+                                <td>Qualcomm Snapdragon 888 (5 nm)</td>
+                            </tr>
+                            <tr>
+                                <td>Armazenamento</td>
+                                <td>128GB e 256GB</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+            </div>
+    </div>
+
+    <?php include("footer.php"); ?>
+
+    <script src="js/jquery.js"></script>
+
+  </body>
+</html>
